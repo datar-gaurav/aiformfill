@@ -1,0 +1,26 @@
+{
+  "name": "aiformfill",
+  "version": "0.1.0",
+  "description": "Analyze and fill forms locally with Ollama. All data encrypted on-device.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "preact": "^10.29.7"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.7.1",
+    "@preact/preset-vite": "^2.10.2",
+    "@types/chrome": "^0.1.14",
+    "@types/node": "^26.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.1.5",
+    "vitest": "^3.2.4"
+  }
+}
